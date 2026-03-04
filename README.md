@@ -45,3 +45,9 @@ MIT License - see LICENSE file for details
 | 1.0.x | Full |
 | 0.9.x | Limited |
 | 0.8.x | None |
+
+
+## Project Goals
+- Display student information in a formatted way
+- Practice Git version control workflows
+- Learn basic C programming concepts
