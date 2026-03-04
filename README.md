@@ -56,3 +56,6 @@ MIT License - see LICENSE file for details
 **Warning:** Make sure you have GCC installed before compiling.
 *Note:* The program requires standard input/output libraries.
 ***Important:*** Always test the program after compilation.
+
+> "This project serves as a practical introduction to version control 
+> and C programming for beginner developers."
