@@ -24,3 +24,5 @@ MIT License - see LICENSE file for details
 
 # Contact
 [Написать автору](sasha0koshel@gmail.com)
+
+[Исходный код на GitHub](https://github.com/sasha0koshel/Algorithms.git)
