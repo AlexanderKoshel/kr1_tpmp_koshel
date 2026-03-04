@@ -31,3 +31,10 @@ MIT License - see LICENSE file for details
 [Написать автору](sasha0koshel@gmail.com)
 
 [Исходный код на GitHub](https://github.com/sasha0koshel/Algorithms.git)
+
+## Git Commands
+| Command | Description |
+|---------|-------------|
+| git init | Initialize a repository |
+| git add | Add files to index |
+| git commit | Create a commit |
