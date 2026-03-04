@@ -19,3 +19,5 @@ The program displays student information including group number and full name.
 \- Make your changes and ensure the code compiles properly
 \- Submit a pull request with a clear description of your changes
 
+# License
+MIT License - see LICENSE file for details
