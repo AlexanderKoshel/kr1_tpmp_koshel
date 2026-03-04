@@ -38,3 +38,10 @@ MIT License - see LICENSE file for details
 | git init | Initialize a repository |
 | git add | Add files to index |
 | git commit | Create a commit |
+
+## Version Support
+| Version | Support |
+|---------|---------|
+| 1.0.x | Full |
+| 0.9.x | Limited |
+| 0.8.x | None |
