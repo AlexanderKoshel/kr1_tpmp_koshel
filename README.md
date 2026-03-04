@@ -1,12 +1,21 @@
-# Мой учебный проект
+# My learning project
 
 ## Description
+
 This project is just a basic git use training. That has short c++ code in src/output.cpp
 
-## Instalation
-1. Go to kr1 
-2. Intall repository
-3. Open src in 
+## Installation
 
-## Usage 
-The program displays student information including group number and full name. 
+1. Go to kr1
+2. Install repository
+3. Open src in
+
+## Usage
+
+The program displays student information including group number and full name.
+
+# Contributing
+\- Fork the repository and create your branch from main
+\- Make your changes and ensure the code compiles properly
+\- Submit a pull request with a clear description of your changes
+
