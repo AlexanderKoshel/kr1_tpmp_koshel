@@ -51,3 +51,8 @@ MIT License - see LICENSE file for details
 - Display student information in a formatted way
 - Practice Git version control workflows
 - Learn basic C programming concepts
+
+## Important Notes
+**Warning:** Make sure you have GCC installed before compiling.
+*Note:* The program requires standard input/output libraries.
+***Important:*** Always test the program after compilation.
