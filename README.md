@@ -9,3 +9,4 @@ This project is just a basic git use training. That has short c++ code in src/ou
 3. Open src in 
 
 ## Usage 
+The program displays student information including group number and full name. 
