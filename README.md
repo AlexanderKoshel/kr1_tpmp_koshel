@@ -21,3 +21,6 @@ The program displays student information including group number and full name.
 
 # License
 MIT License - see LICENSE file for details
+
+# Contact
+[Написать автору](sasha0koshel@gmail.com)
