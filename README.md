@@ -8,3 +8,4 @@ This project is just a basic git use training. That has short c++ code in src/ou
 2. Intall repository
 3. Open src in 
 
+## Usage 
