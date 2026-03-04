@@ -4,6 +4,11 @@
 
 This project is just a basic git use training. That has short c++ code in src/output.cpp
 
+![Логотип Git](https://git-scm.com/images/logo2x.png)
+
+This project demonstrates a simple C program that displays student information. 
+It serves as a learning exercise for Git version control and basic C programming.
+
 ## Installation
 
 1. Go to kr1
